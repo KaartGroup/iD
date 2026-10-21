@@ -1227,8 +1227,7 @@ en:
     title: Maprizon
     tooltip: "Street-level photos from Maprizon"
     report: "Report"
-    # PLACEHOLDER(maprizon): replace with the real licence of the Maprizon photos
-    license: "Licence: TBD"
+    license: "CC BY-SA 4.0"
   street_side:
     minzoom_tooltip: "Zoom in to see street-side photos"
   local_photos:
